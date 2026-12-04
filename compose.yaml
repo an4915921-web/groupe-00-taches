@@ -1,0 +1,10 @@
+# Docker Compose lance notre application en une seule commande.
+services:
+  web:
+    # On construit l'image à partir du Dockerfile de ce dossier.
+    build: .
+    # Le nom du conteneur.
+    container_name: taches-web
+    # Port 8080 de votre PC -> port 80 du conteneur.
+    ports:
+      - "8080:80"
