@@ -8,3 +8,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
+      - name: Verification de syntaxe
+        run: php -l tests/verifier.php
+      - name: Execution des tests
+        run: php tests/verifier.php
