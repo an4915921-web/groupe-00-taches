@@ -15,3 +15,17 @@ Petite application web de suivi de tâches, réalisée en HTML, CSS et JavaScrip
 | M2 · CSS | feature-css | style.css | Votre Prénom Nom | an4915921-web |
 | M3 · JavaScript | feature-js | script.js | Votre Prénom Nom | an4915921-web |
 | M4 · Intégration | feature-readme | README.md | Votre Prénom Nom | an4915921-web |
+
+## État de la CI
+![CI](https://github.com/an4915921-web/groupe-00-taches/actions/workflows/ci.yml/badge.svg)
+
+## Lancer avec Docker
+```bash
+docker compose up -d --build
+```
+L'application est ensuite disponible sur http://localhost:8080.
+
+Pour l'arrêter :
+```bash
+docker compose down
+```
